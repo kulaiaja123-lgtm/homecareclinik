@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <!-- Background -->
+  <rect width="400" height="500" rx="16" fill="#E0F2F1"/>
+  <circle cx="200" cy="175" r="115" fill="#B2DFDB" opacity="0.4"/>
+  
+  <!-- Body - Teal/green scrub top -->
+  <path d="M118 335 C118 275 156 252 200 252 C244 252 282 275 282 335 L288 500 L112 500 Z" fill="#00897B"/>
+  
+  <!-- Scrub V-neck -->
+  <path d="M172 258 L200 290 L228 258" fill="#00796B" stroke="#00695C" stroke-width="1"/>
+  
+  <!-- Undershirt visible at V-neck -->
+  <path d="M180 262 L200 280 L220 262" fill="white" opacity="0.9"/>
+  
+  <!-- Neck -->
+  <rect x="185" y="222" width="30" height="36" rx="8" fill="#C8A07A"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="185" rx="56" ry="60" fill="#C8A07A"/>
+  
+  <!-- Hair - Male nurse, short neat hair -->
+  <path d="M144 178 C144 130 170 108 200 108 C230 108 256 130 256 178 C256 165 248 145 238 138 C228 131 215 127 200 127 C185 127 172 131 162 138 C152 145 144 165 144 178Z" fill="#1B1B1B"/>
+  <path d="M144 178 L144 190" stroke="#1B1B1B" stroke-width="3"/>
+  <path d="M256 178 L256 190" stroke="#1B1B1B" stroke-width="3"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="180" cy="188" rx="6.5" ry="7" fill="#3E2723"/>
+  <ellipse cx="220" cy="188" rx="6.5" ry="7" fill="#3E2723"/>
+  <circle cx="178" cy="186" r="2.5" fill="white"/>
+  <circle cx="218" cy="186" r="2.5" fill="white"/>
+  
+  <!-- Eyebrows -->
+  <path d="M168 176 Q180 170 193 175" stroke="#1B1B1B" stroke-width="2.5" fill="none"/>
+  <path d="M207 175 Q220 170 232 176" stroke="#1B1B1B" stroke-width="2.5" fill="none"/>
+  
+  <!-- Friendly smile -->
+  <path d="M186 210 Q200 222 214 210" stroke="#8D6E63" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Scrub pocket -->
+  <path d="M140 370 L180 370 L180 405 L140 405 Z" fill="#00796B" stroke="#00695C" stroke-width="1"/>
+  <!-- Pen in pocket -->
+  <rect x="155" y="362" width="4" height="16" rx="1" fill="#FFFFFF" opacity="0.8"/>
+  
+  <!-- ID Badge on lanyard -->
+  <path d="M200 252 L215 280 L215 290" stroke="#26A69A" stroke-width="2" fill="none"/>
+  <rect x="205" y="290" width="22" height="30" rx="3" fill="white" stroke="#4DB6AC" stroke-width="1"/>
+  <circle cx="216" cy="300" r="5" fill="#E0F2F1"/>
+  <line x1="209" y1="310" x2="223" y2="310" stroke="#B2DFDB" stroke-width="1.5"/>
+  <line x1="211" y1="315" x2="221" y2="315" stroke="#B2DFDB" stroke-width="1"/>
+  
+  <!-- Sleeve seams -->
+  <path d="M118 335 L138 340" stroke="#00695C" stroke-width="1"/>
+  <path d="M282 335 L262 340" stroke="#00695C" stroke-width="1"/>
+  
+  <!-- Watch on wrist hint -->
+  <rect x="265" y="395" width="16" height="12" rx="3" fill="#37474F"/>
+  <rect x="268" y="398" width="10" height="6" rx="1" fill="#78909C"/>
+</svg>

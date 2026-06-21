@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 215 28% 17%; /* #1F2937 */
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 17%;
+    --primary: 175 84% 32%; /* #0D9488 */
+    --primary-foreground: 0 0% 100%; /* #FFFFFF */
+    --secondary: 166 71% 96%; /* #F0FDFA background-alt alternative */
+    --secondary-foreground: 215 28% 17%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 46%; /* #6B7280 */
+    --accent: 46 65% 52%; /* #D4AF37 */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%; /* #EF4444 */
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 175 84% 32%;
+    --radius: 0.5rem;
+    --background-alt: 166 71% 96%; /* #F0FDFA */
+    --success: 160 84% 39%; /* #10B981 */
+    --warning: 38 92% 50%; /* #F59E0B */
+
+    /* Teal Page Background System */
+    --page-bg-from: 166 71% 96%;       /* teal-50 #F0FDFA */
+    --page-bg-via: 168 64% 93%;        /* teal-50/80 */
+    --page-bg-to: 174 72% 88%;         /* teal-100 #CCFBF1 */
+
+    /* Card Glassmorphism */
+    --card-glass-bg: rgba(255,255,255,0.75);
+    --card-glass-border: rgba(20,184,166,0.2);
+    --card-glass-blur: 16px;
+    --card-glass-shadow: 0 4px 24px rgba(13,148,136,0.12);
+
+    /* Section alternation */
+    --section-teal-light: 166 71% 96%;  /* #F0FDFA */
+    --section-teal-mid: 168 58% 91%;    /* #CCFBF1 */
+    --section-white: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Offset for sticky navbar (64px) so anchor targets aren't hidden */
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(
+      160deg,
+      hsl(162, 65%, 85%) 0%,
+      hsl(170, 60%, 80%) 35%,
+      hsl(160, 55%, 83%) 70%,
+      hsl(172, 58%, 82%) 100%
+    );
+    background-attachment: fixed;
+    min-height: 100dvh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  .animate-slide-up {
+    animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <!-- Background -->
+  <rect width="400" height="500" rx="16" fill="#E0F2F1"/>
+  <circle cx="200" cy="180" r="120" fill="#B2DFDB" opacity="0.5"/>
+  
+  <!-- Body - White coat -->
+  <path d="M115 340 C115 275 155 255 200 255 C245 255 285 275 285 340 L285 500 L115 500 Z" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- Coat collar and lapels -->
+  <path d="M155 268 L170 295 L200 305 L230 295 L245 268" fill="#F5F5F5" stroke="#E0E0E0" stroke-width="1"/>
+  <path d="M160 270 L200 305 L240 270" fill="none" stroke="#B0BEC5" stroke-width="2"/>
+  
+  <!-- Tie -->
+  <path d="M195 290 L200 370 L205 290" fill="#00897B"/>
+  
+  <!-- Shirt collar -->
+  <path d="M185 275 L195 290 L200 285 L205 290 L215 275" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- Neck -->
+  <rect x="185" y="225" width="30" height="38" rx="8" fill="#D7A98C"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="185" rx="58" ry="62" fill="#D7A98C"/>
+  
+  <!-- Hair - Male doctor, short dark hair -->
+  <path d="M142 175 C142 128 168 105 200 105 C232 105 258 128 258 175 C258 160 250 140 235 132 C220 125 200 122 185 125 C168 128 150 140 142 175Z" fill="#212121"/>
+  <path d="M142 175 L142 185" stroke="#212121" stroke-width="4"/>
+  <path d="M258 175 L258 185" stroke="#212121" stroke-width="4"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="178" cy="188" rx="7" ry="7.5" fill="#3E2723"/>
+  <ellipse cx="222" cy="188" rx="7" ry="7.5" fill="#3E2723"/>
+  <circle cx="176" cy="186" r="2.5" fill="white"/>
+  <circle cx="220" cy="186" r="2.5" fill="white"/>
+  
+  <!-- Eyebrows - thicker/masculine -->
+  <path d="M166 175 Q178 169 192 174" stroke="#1B1B1B" stroke-width="3" fill="none"/>
+  <path d="M208 174 Q222 169 234 175" stroke="#1B1B1B" stroke-width="3" fill="none"/>
+  
+  <!-- Nose hint -->
+  <path d="M198 198 Q200 206 202 198" stroke="#BF8A70" stroke-width="1.5" fill="none"/>
+  
+  <!-- Smile -->
+  <path d="M186 213 Q200 224 214 213" stroke="#A1887F" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Stethoscope -->
+  <path d="M170 305 Q168 345 200 358 Q232 345 230 305" stroke="#00897B" stroke-width="3.5" fill="none"/>
+  <circle cx="200" cy="362" r="11" fill="#00897B"/>
+  <circle cx="200" cy="362" r="6" fill="#4DB6AC"/>
+  
+  <!-- Name badge -->
+  <rect x="225" y="315" width="38" height="24" rx="3" fill="#E8F5E9" stroke="#00897B" stroke-width="1"/>
+  <line x1="231" y1="323" x2="257" y2="323" stroke="#00897B" stroke-width="1.5"/>
+  <line x1="231" y1="329" x2="251" y2="329" stroke="#B2DFDB" stroke-width="1"/>
+  
+  <!-- Coat pocket -->
+  <path d="M135 370 L170 370 L170 400 L135 400 Z" fill="none" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Pen in pocket -->
+  <rect x="148" y="362" width="4" height="18" rx="1" fill="#1565C0"/>
+  <circle cx="150" cy="362" r="2" fill="#1565C0"/>
+</svg>

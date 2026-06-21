@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <!-- Background - warm home interior -->
+  <rect width="800" height="600" rx="16" fill="#FFF8E1"/>
+  
+  <!-- Room walls -->
+  <rect x="0" y="0" width="800" height="420" fill="#FFECB3" opacity="0.3"/>
+  
+  <!-- Floor -->
+  <rect x="0" y="420" width="800" height="180" fill="#D7CCC8"/>
+  <rect x="0" y="420" width="800" height="4" fill="#BCAAA4"/>
+  
+  <!-- Window with curtains -->
+  <rect x="500" y="60" width="160" height="200" rx="4" fill="#81D4FA" stroke="#B0BEC5" stroke-width="2"/>
+  <line x1="580" y1="60" x2="580" y2="260" stroke="#B0BEC5" stroke-width="1"/>
+  <line x1="500" y1="160" x2="660" y2="160" stroke="#B0BEC5" stroke-width="1"/>
+  <!-- Curtains -->
+  <path d="M490 55 Q495 160 490 265" stroke="#CE93D8" stroke-width="8" fill="none" opacity="0.4"/>
+  <path d="M670 55 Q665 160 670 265" stroke="#CE93D8" stroke-width="8" fill="none" opacity="0.4"/>
+  <!-- Sunlight through window -->
+  <ellipse cx="580" cy="350" rx="100" ry="60" fill="#FFF9C4" opacity="0.3"/>
+  
+  <!-- Bookshelf on wall -->
+  <rect x="60" y="80" width="100" height="150" rx="3" fill="#8D6E63"/>
+  <rect x="65" y="85" width="90" height="30" fill="#A1887F"/>
+  <rect x="65" y="120" width="90" height="30" fill="#A1887F"/>
+  <rect x="65" y="155" width="90" height="30" fill="#A1887F"/>
+  <!-- Books -->
+  <rect x="70" y="88" width="8" height="24" fill="#EF5350"/>
+  <rect x="80" y="90" width="8" height="22" fill="#42A5F5"/>
+  <rect x="90" y="87" width="8" height="25" fill="#66BB6A"/>
+  <rect x="70" y="123" width="8" height="24" fill="#FFA726"/>
+  <rect x="80" y="125" width="8" height="22" fill="#AB47BC"/>
+  
+  <!-- Bed / Sofa where patient sits -->
+  <rect x="280" y="300" width="300" height="140" rx="12" fill="#A5D6A7"/>
+  <rect x="275" y="295" width="310" height="15" rx="6" fill="#81C784"/>
+  <!-- Pillows -->
+  <ellipse cx="320" cy="310" rx="30" ry="20" fill="#C8E6C9"/>
+  <ellipse cx="550" cy="310" rx="25" ry="18" fill="#E8F5E9"/>
+  <!-- Blanket -->
+  <rect x="300" y="380" width="260" height="55" rx="6" fill="#66BB6A" opacity="0.5"/>
+  
+  <!-- Bedside table -->
+  <rect x="590" y="330" width="50" height="70" rx="4" fill="#8D6E63"/>
+  <rect x="593" y="333" width="44" height="10" fill="#A1887F"/>
+  <!-- Glass of water on table -->
+  <rect x="605" y="318" width="16" height="18" rx="2" fill="#B3E5FC" stroke="#81D4FA" stroke-width="1"/>
+  <!-- Medicine bottle -->
+  <rect x="625" y="322" width="10" height="14" rx="2" fill="#FFAB91"/>
+  <rect x="626" y="318" width="8" height="5" rx="1" fill="#FF7043"/>
+  
+  <!-- ELDERLY PATIENT - sitting on bed -->
+  <!-- Patient body -->
+  <path d="M380 340 C380 310 400 295 420 295 C440 295 460 310 460 340 L460 440 L380 440 Z" fill="#E8EAF6"/>
+  
+  <!-- Patient neck -->
+  <rect x="410" y="265" width="20" height="25" rx="5" fill="#FFCCBC"/>
+  
+  <!-- Patient head -->
+  <ellipse cx="420" cy="240" rx="38" ry="42" fill="#FFCCBC"/>
+  
+  <!-- Patient hair - gray/white elderly -->
+  <path d="M382 232 C382 198 400 180 420 180 C440 180 458 198 458 232 C458 222 452 208 442 204 C432 200 425 198 420 198 C415 198 408 200 398 204 C388 208 382 222 382 232Z" fill="#BDBDBD"/>
+  
+  <!-- Patient eyes - kind -->
+  <ellipse cx="408" cy="242" rx="4" ry="4.5" fill="#5D4037"/>
+  <ellipse cx="432" cy="242" rx="4" ry="4.5" fill="#5D4037"/>
+  
+  <!-- Glasses -->
+  <circle cx="408" cy="242" r="10" fill="none" stroke="#78909C" stroke-width="1.5"/>
+  <circle cx="432" cy="242" r="10" fill="none" stroke="#78909C" stroke-width="1.5"/>
+  <line x1="418" y1="242" x2="422" y2="242" stroke="#78909C" stroke-width="1.5"/>
+  
+  <!-- Patient warm smile -->
+  <path d="M410 258 Q420 266 430 258" stroke="#BCAAA4" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  
+  <!-- Patient arm reaching toward nurse -->
+  <path d="M380 340 Q350 360 340 370" stroke="#FFCCBC" stroke-width="12" fill="none" stroke-linecap="round"/>
+  
+  <!-- NURSE - standing beside bed, caring -->
+  <!-- Nurse body - teal scrubs -->
+  <path d="M180 360 C180 320 200 305 225 305 C250 305 270 320 270 360 L275 520 L175 520 Z" fill="#00897B"/>
+  
+  <!-- Nurse V-neck -->
+  <path d="M205 310 L225 330 L245 310" fill="#00796B"/>
+  <path d="M210 312 L225 325 L240 312" fill="white" opacity="0.8"/>
+  
+  <!-- Nurse neck -->
+  <rect x="215" y="278" width="20" height="28" rx="5" fill="#FFCCBC"/>
+  
+  <!-- Nurse head -->
+  <ellipse cx="225" cy="252" rx="38" ry="42" fill="#FFCCBC"/>
+  
+  <!-- Nurse hair - female, tied back -->
+  <path d="M187 245 C187 210 205 192 225 192 C245 192 263 210 263 245 C263 235 258 220 250 215 C242 210 235 207 225 207 C215 207 208 210 200 215 C192 220 187 235 187 245Z" fill="#4E342E"/>
+  <ellipse cx="225" cy="200" rx="16" ry="10" fill="#4E342E"/>
+  
+  <!-- Nurse eyes - looking at patient with care -->
+  <ellipse cx="215" cy="254" rx="4" ry="5" fill="#4E342E"/>
+  <ellipse cx="237" cy="254" rx="4" ry="5" fill="#4E342E"/>
+  <circle cx="216" cy="253" r="1.5" fill="white"/>
+  <circle cx="238" cy="253" r="1.5" fill="white"/>
+  
+  <!-- Nurse caring smile -->
+  <path d="M214 270 Q225 280 236 270" stroke="#E57373" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nurse arm holding patient's hand -->
+  <path d="M270 360 Q300 365 340 370" stroke="#FFCCBC" stroke-width="11" fill="none" stroke-linecap="round"/>
+  
+  <!-- Hands together (caring gesture) -->
+  <circle cx="340" cy="370" r="10" fill="#FFCCBC"/>
+  
+  <!-- Nurse medical bag on floor -->
+  <rect x="150" y="480" width="50" height="35" rx="6" fill="#00897B"/>
+  <rect x="167" y="475" width="16" height="8" rx="3" fill="#00796B"/>
+  <!-- Cross on bag -->
+  <rect x="168" y="490" width="14" height="4" rx="1" fill="white"/>
+  <rect x="173" y="485" width="4" height="14" rx="1" fill="white"/>
+  
+  <!-- Stethoscope on nurse -->
+  <path d="M210 320 Q208 345 218 355" stroke="#26A69A" stroke-width="2" fill="none"/>
+  <path d="M240 320 Q242 345 232 355" stroke="#26A69A" stroke-width="2" fill="none"/>
+  
+  <!-- Blood pressure monitor on table -->
+  <rect x="90" y="395" width="50" height="35" rx="4" fill="#ECEFF1"/>
+  <rect x="95" y="400" width="40" height="20" rx="2" fill="#B0BEC5"/>
+  <rect x="100" y="403" width="30" height="14" rx="1" fill="#E3F2FD"/>
+  <text x="115" y="414" text-anchor="middle" fill="#00897B" font-size="8" font-family="sans-serif">120/80</text>
+  
+  <!-- Warm light glow from window -->
+  <ellipse cx="580" cy="200" rx="120" ry="200" fill="#FFF9C4" opacity="0.1"/>
+  
+  <!-- Heart symbol floating (warmth/care indicator) -->
+  <path d="M340 200 C340 190 350 185 355 190 C360 185 370 190 370 200 C370 210 355 222 355 222 C355 222 340 210 340 200Z" fill="#EF5350" opacity="0.3"/>
+  <path d="M310 180 C310 174 316 171 319 174 C322 171 328 174 328 180 C328 186 319 193 319 193 C319 193 310 186 310 180Z" fill="#EF5350" opacity="0.2"/>
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#E6F7F2"/>
+  <rect x="250" y="150" width="300" height="300" rx="24" fill="#0E7A5B" opacity="0.15"/>
+  <circle cx="400" cy="260" r="60" fill="#0E7A5B" opacity="0.25"/>
+  <path d="M380 240 h40 M400 220 v40" stroke="#0E7A5B" stroke-width="8" stroke-linecap="round"/>
+  <rect x="320" y="340" width="160" height="16" rx="8" fill="#0E7A5B" opacity="0.2"/>
+  <rect x="340" y="370" width="120" height="12" rx="6" fill="#0E7A5B" opacity="0.15"/>
+  <text x="400" y="500" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0E7A5B" opacity="0.6">hero-main.webp placeholder</text>
+</svg>

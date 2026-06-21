@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <!-- Background -->
+  <rect width="400" height="500" rx="16" fill="#E8F5E9"/>
+  <circle cx="200" cy="175" r="115" fill="#C8E6C9" opacity="0.5"/>
+  
+  <!-- Body - White nurse uniform -->
+  <path d="M130 330 C130 278 162 258 200 258 C238 258 270 278 270 330 L275 500 L125 500 Z" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- Uniform V-neck -->
+  <path d="M175 262 L200 290 L225 262" fill="#F0F0F0" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- Neck -->
+  <rect x="186" y="225" width="28" height="36" rx="7" fill="#FFCCBC"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="188" rx="52" ry="57" fill="#FFCCBC"/>
+  
+  <!-- Hair - Female nurse, tied back with cap -->
+  <path d="M148 180 C148 135 172 112 200 112 C228 112 252 135 252 180 C252 168 246 148 236 142 C226 136 214 133 200 133 C186 133 174 136 164 142 C154 148 148 168 148 180Z" fill="#4E342E"/>
+  <!-- Hair bun (tied back) -->
+  <ellipse cx="200" cy="128" rx="22" ry="14" fill="#4E342E"/>
+  
+  <!-- Nurse cap -->
+  <path d="M162 148 L200 132 L238 148 L232 155 L200 142 L168 155 Z" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Red cross on cap -->
+  <rect x="194" y="136" width="12" height="4" rx="1" fill="#EF5350"/>
+  <rect x="198" y="132" width="4" height="12" rx="1" fill="#EF5350"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="182" cy="190" rx="5.5" ry="6.5" fill="#4E342E"/>
+  <ellipse cx="218" cy="190" rx="5.5" ry="6.5" fill="#4E342E"/>
+  <circle cx="180" cy="188" r="2" fill="white"/>
+  <circle cx="216" cy="188" r="2" fill="white"/>
+  
+  <!-- Eyebrows - feminine -->
+  <path d="M172 180 Q182 176 192 179" stroke="#6D4C41" stroke-width="1.8" fill="none"/>
+  <path d="M208 179 Q218 176 228 180" stroke="#6D4C41" stroke-width="1.8" fill="none"/>
+  
+  <!-- Gentle smile -->
+  <path d="M188 210 Q200 222 212 210" stroke="#E57373" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Emblem / Badge on chest -->
+  <circle cx="160" cy="305" r="16" fill="#E8F5E9" stroke="#00897B" stroke-width="1.5"/>
+  <rect x="154" y="302" width="12" height="4" rx="1" fill="#00897B"/>
+  <rect x="158" y="298" width="4" height="12" rx="1" fill="#00897B"/>
+  
+  <!-- ID badge clip -->
+  <rect x="230" y="290" width="6" height="6" rx="1" fill="#B0BEC5"/>
+  <rect x="222" y="296" width="22" height="32" rx="3" fill="white" stroke="#00897B" stroke-width="1"/>
+  <circle cx="233" cy="308" r="6" fill="#E0F2F1"/>
+  <line x1="226" y1="318" x2="240" y2="318" stroke="#B2DFDB" stroke-width="1.5"/>
+  <line x1="228" y1="323" x2="238" y2="323" stroke="#B2DFDB" stroke-width="1"/>
+  
+  <!-- Stethoscope around neck -->
+  <path d="M180 268 Q175 290 185 310" stroke="#00897B" stroke-width="2.5" fill="none"/>
+  <path d="M220 268 Q225 290 215 310" stroke="#00897B" stroke-width="2.5" fill="none"/>
+  
+  <!-- Sleeve edges -->
+  <path d="M130 330 L145 335" stroke="#E0E0E0" stroke-width="1"/>
+  <path d="M270 330 L255 335" stroke="#E0E0E0" stroke-width="1"/>
+</svg>
